@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c3d977dca55899f4f901c5051fe87e85, type: 3}
+  m_Name: ShopDatabase
+  m_EditorClassIdentifier: Assembly-CSharp::SparkShot.Systems.Shop.ShopDatabase
+  allItems:
+  - {fileID: 11400000, guid: b09ebb759fe7f9b41889ca323864c57a, type: 2}
+  - {fileID: 11400000, guid: f2e76dba0a2094b479f97cea819df7d5, type: 2}
+  - {fileID: 11400000, guid: 20b5f2dd7267a96478569bff071badb3, type: 2}
+  - {fileID: 11400000, guid: 4389898aad3e5a24780acf9c6e4d327a, type: 2}
+  - {fileID: 11400000, guid: 26b918120c6af2d4e97eacde5913b1b6, type: 2}
+  - {fileID: 11400000, guid: afdc60aec6e72a141918c6d8620e18fa, type: 2}
+  - {fileID: 11400000, guid: 923cd44cdd0d34c4fa00c545a05a1599, type: 2}
+  - {fileID: 11400000, guid: d957abcaa5f0e654bbf87b966c9afae4, type: 2}
+  - {fileID: 11400000, guid: a412868d415772d4abdde5daeef725bd, type: 2}
+  - {fileID: 11400000, guid: 5ed6691cff9a4aa42ba2ac90ed143a65, type: 2}
+  - {fileID: 11400000, guid: a45194922aeb1bc43a2b0a1e4b121f42, type: 2}
+  - {fileID: 11400000, guid: 740eeff6a8578ab449fcead3c14e0627, type: 2}
+  - {fileID: 11400000, guid: 00f26edf77d84fa4cafc5df2b6f0f047, type: 2}
+  sparkCoreTitle: SPARK CORES
+  trailTitle: COSMIC TRAILS
+  lumaSkinTitle: LUMA SKINS
+  deathEffectTitle: DEATH EFFECTS
+  specialTitle: SPECIAL ITEMS
+  featuredItems: []
